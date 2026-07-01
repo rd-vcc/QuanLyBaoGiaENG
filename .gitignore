@@ -1,0 +1,32 @@
+# Node.js
+node_modules/
+dist/
+build/
+
+# Python / Flask
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
